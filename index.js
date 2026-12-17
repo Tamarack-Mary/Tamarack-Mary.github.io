@@ -30,7 +30,7 @@
     Burlington, WI USA<br />
     +1 262.763.9500`,coordinates:[-88.30388,42.69204],type:"serviceCenter"},{name:"Fly ASG Limited",address:`Guernsey International Airport (EGJB)<br />
     Guernsey Channel Islands<br />
-    +44 1481 265750`,coordinates:[-2.60024,49.43124],type:"serviceCenter"},{name:"GA Jet Mx",address:`Gwinnet County Airport - Brisco Field (KLZU)<br />
+    +44 1481 265750`,coordinates:[-2.60024,49.43124],type:"serviceCenter"},{name:"GA Jet Mx",address:`Gwinnett County Airport - Brisco Field (KLZU)<br />
     Lawrenceville, GA USA<br />
     +1 855.513.4526`,coordinates:[-83.96391,33.97495],type:"serviceCenter"},{name:"Signature Technicair EMEA",address:`Bournemouth Airport (EGHH)<br />
     Christchurch, Dorset UK<br />
