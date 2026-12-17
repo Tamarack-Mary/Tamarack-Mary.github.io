@@ -146,7 +146,7 @@ const markers = [
   },
   {
     name: "GA Jet Mx",
-    address: `Gwinnet County Airport - Brisco Field (KLZU)<br />
+    address: `Gwinnett County Airport - Brisco Field (KLZU)<br />
     Lawrenceville, GA USA<br />
     +1 855.513.4526`,
     coordinates: [-83.96391, 33.97495],
